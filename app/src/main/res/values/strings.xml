@@ -28,4 +28,14 @@
     <string name="library_empty_message">No video files are on this device yet.</string>
     <string name="library_no_results_title">No matches</string>
     <string name="library_no_results_message">No videos match your search.</string>
+
+    <string name="player_play">Play</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_previous">Previous video</string>
+    <string name="player_next">Next video</string>
+    <string name="player_back">Back</string>
+    <string name="player_rotate">Rotate</string>
+    <string name="player_portrait">Portrait</string>
+    <string name="player_audio_tracks">Audio</string>
+    <string name="player_error">Cannot play this video</string>
 </resources>
