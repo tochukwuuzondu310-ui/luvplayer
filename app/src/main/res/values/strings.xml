@@ -1,3 +1,31 @@
 <resources>
     <string name="app_name">LuvPlayer</string>
+
+    <string name="permission_title">Allow video access</string>
+    <string name="permission_message">LuvPlayer needs permission to read the videos on this device. Nothing is uploaded or shared.</string>
+    <string name="permission_allow">Allow access</string>
+    <string name="permission_denied_title">Permission denied</string>
+    <string name="permission_denied_message">Without permission, LuvPlayer cannot show your videos. Grant access in settings or try again.</string>
+    <string name="permission_open_settings">Open settings</string>
+
+    <string name="partial_access_message">Limited access: only the videos you selected are shown.</string>
+    <string name="partial_access_select_more">Select more</string>
+
+    <string name="search_placeholder">Search videos or folders</string>
+    <string name="clear_search">Clear</string>
+
+    <string name="sort_name">Name</string>
+    <string name="sort_date">Date</string>
+    <string name="sort_duration">Duration</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_ascending">Ascending</string>
+    <string name="sort_descending">Descending</string>
+    <string name="sort_direction">Order: %1$s</string>
+
+    <string name="library_error">Could not load videos</string>
+    <string name="retry">Retry</string>
+    <string name="library_empty_title">No videos found</string>
+    <string name="library_empty_message">No video files are on this device yet.</string>
+    <string name="library_no_results_title">No matches</string>
+    <string name="library_no_results_message">No videos match your search.</string>
 </resources>
